@@ -18,18 +18,18 @@ resource "aws_iam_role_policy_attachment" "basic" {
 
 
 resource "aws_lambda_function" "this" {
-  function_name    = "${var.name}-${var.environment}"
+  function_name = "${var.name}-${var.environment}"
 
   filename         = "${path.module}/../../../app/function.zip"
   source_code_hash = filebase64sha256("${path.module}/../../../app/function.zip")
-  
-  handler          = "index.handler"
-  runtime          = "nodejs22.x"
-  
 
-  architectures    = var.architectures
-  memory_size      = var.memory_size
-  role             = aws_iam_role.lambda.arn
+  handler = "index.handler"
+  runtime = "nodejs22.x"
+
+
+  architectures = var.architectures
+  memory_size   = var.memory_size
+  role          = aws_iam_role.lambda.arn
 
   environment {
     variables = {
