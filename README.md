@@ -1,5 +1,7 @@
 # Exercise 3.2 — Lambda Currency Converter 
 
+[PR #1 — ci: Terraform CI pipeline](https://github.com/JAL0NS0/oyd-exercise-3-2/pull/1)
+
 ## Evidence
 
 **Lambda Function Details:**
