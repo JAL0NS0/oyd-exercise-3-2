@@ -1,0 +1,7 @@
+{
+    "FunctionArn": "arn:aws:lambda:us-west-2:640168441465:function:exercise-lambda-dev",
+    "State": "Active",
+    "Arch": [
+        "arm64"
+    ]
+}
